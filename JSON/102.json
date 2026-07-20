@@ -2,6 +2,63 @@
   "Data": {
     "Infos": [
       {
+        "Description": "会员专属阅读背景",
+        "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/a66c69d867b569ffe18c41cd1ea14821.zip",
+        "HaveStatus": 0,
+        "Id": 2382,
+        "ImageUrl": "https://bossaudioandcomic-1252317822.image.myqcloud.com/activity/document/cb47e7a2b0df0990e2812ccedd35559c.jpg",
+        "MD5": "a66c69d867b569ffe18c41cd1ea14821",
+        "MSize": "80.5KB",
+        "Name": "雨后廊下",
+        "PreviewImages": [
+          "https://bossaudioandcomic-1252317822.image.myqcloud.com/activity/document/9940900ff821125f0e6ad3afc91dd308.png"
+        ],
+        "PreviewTypes": [
+          0
+        ],
+        "ThemeBackGround": "#B5D8EB",
+        "ThemeSubType": 0,
+        "ThemeType": 102
+      },
+      {
+        "Description": "会员专属阅读背景",
+        "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/745631ce2eae2f0c673ec63f781f98e6.zip",
+        "HaveStatus": 0,
+        "Id": 2381,
+        "ImageUrl": "https://bossaudioandcomic-1252317822.image.myqcloud.com/activity/document/c181aa63a3dc99afbd7024862fc43406.jpg",
+        "MD5": "745631ce2eae2f0c673ec63f781f98e6",
+        "MSize": "61.3KB",
+        "Name": "夏夜海岸",
+        "PreviewImages": [
+          "https://bossaudioandcomic-1252317822.image.myqcloud.com/activity/document/99ccfc1d557a41c6959ce794a4631a27.png"
+        ],
+        "PreviewTypes": [
+          0
+        ],
+        "ThemeBackGround": "#38599B",
+        "ThemeSubType": 0,
+        "ThemeType": 102
+      },
+      {
+        "Description": "会员专属阅读背景",
+        "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/44e9d073399276ffe893e9fdaddd921c.zip",
+        "HaveStatus": 0,
+        "Id": 2380,
+        "ImageUrl": "https://bossaudioandcomic-1252317822.image.myqcloud.com/activity/document/d303fc4fa680606dadeb0f083bd0e1bc.jpg",
+        "MD5": "44e9d073399276ffe893e9fdaddd921c",
+        "MSize": "47.4KB",
+        "Name": "夏日海滩",
+        "PreviewImages": [
+          "https://bossaudioandcomic-1252317822.image.myqcloud.com/activity/document/e46ac4abdcacfe4a6243cb64250be4d9.png"
+        ],
+        "PreviewTypes": [
+          0
+        ],
+        "ThemeBackGround": "#B5D8EB",
+        "ThemeSubType": 0,
+        "ThemeType": 102
+      },
+      {
         "Description": "烟花烂漫",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/aa4baa2196e5b3fe1a8e9767eace5d7d.zip",
         "HaveStatus": 0,
