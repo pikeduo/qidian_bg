@@ -45,7 +45,38 @@ def record_md5(md5):
         f.write(f"{md5}\n")
 
 
+def find_background(zip_ref):
+    """从压缩包中定位阅读底图，兼容主题配置指定的文件名。"""
+    files = {
+        info.filename: info
+        for info in zip_ref.infolist()
+        if not info.is_dir() and "__MACOSX" not in info.filename.split("/")
+    }
+    for path, info in files.items():
+        if os.path.splitext(path.rsplit("/", 1)[-1])[0] == "readBg":
+            return info
+
+    for path, info in files.items():
+        folder, _, filename = path.rpartition("/")
+        if filename != "theme.json":
+            continue
+        try:
+            config = json.loads(zip_ref.read(info))
+        except (json.JSONDecodeError, UnicodeDecodeError):
+            continue
+
+        # 部分主题通过 bg.image 引用非标准命名的底图，例如 11readBg.jpg。
+        background = config.get("bg") if isinstance(config, dict) else None
+        image = background.get("image") if isinstance(background, dict) else None
+        if isinstance(image, str) and image:
+            image_path = f"{folder}/{image}" if folder else image
+            if image_path in files:
+                return files[image_path]
+    return None
+
+
 def process_themes():
+    """按主题分类增量提取阅读底图，并记录成功处理的 MD5。"""
     processed_md5 = load_processed_md5()
     print(f"[*] 成功加载本地记录，发现 {len(processed_md5)} 条已处理数据。")
 
@@ -107,34 +138,23 @@ def process_themes():
                     # 2. 从压缩包中直接“抽”出文件，不进行全量解压！
                     try:
                         with zipfile.ZipFile(zip_path, 'r') as zip_ref:
-                            found = False
-                            # 遍历压缩包内的文件清单
-                            for info in zip_ref.infolist():
-                                # 即使路径乱码，英文的文件名 readBg 依然是正常的
-                                filename = info.filename.split('/')[-1]
-                                if not filename:
-                                    continue
+                            info = find_background(zip_ref)
+                            if info is None:
+                                print("未找到阅读底图。")
+                                continue
 
-                                base_name, ext = os.path.splitext(filename)
+                            _, ext = os.path.splitext(info.filename)
+                            final_filename = f"{safe_name}_{md5}{ext}"
+                            final_filepath = os.path.join(target_folder, final_filename)
 
-                                # 只要发现名字叫 readBg 的文件
-                                if base_name == "readBg":
-                                    final_filename = f"{safe_name}_{md5}{ext}"
-                                    final_filepath = os.path.join(target_folder, final_filename)
+                            # 直接使用文件流读取内部文件并保存到外面
+                            with zip_ref.open(info) as source_file:
+                                with open(final_filepath, 'wb') as target_file:
+                                    shutil.copyfileobj(source_file, target_file)
 
-                                    # 直接使用文件流读取内部文件并保存到外面
-                                    with zip_ref.open(info) as source_file:
-                                        with open(final_filepath, 'wb') as target_file:
-                                            shutil.copyfileobj(source_file, target_file)
-
-                                    found = True
-                                    processed_md5.add(md5)
-                                    record_md5(md5)
-                                    print(f"提取成功！(格式: {ext})")
-                                    break
-
-                            if not found:
-                                print("未找到前缀为 readBg 的图片文件。")
+                            processed_md5.add(md5)
+                            record_md5(md5)
+                            print(f"提取成功！(格式: {ext})")
 
                     except zipfile.BadZipFile:
                         print("压缩包损坏或无效。")

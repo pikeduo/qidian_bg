@@ -2,32 +2,36 @@
   "Data": {
     "Infos": [
       {
-        "Description": "出圈指数解锁",
-        "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/2b054021bacfc9fa19799dd2e53037da.zip",
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
+        "Description": "姐姐，我也要一起当女仆吗",
+        "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/bdb41b085b5ce89fc2c8470e16e5d597.zip",
         "HaveStatus": 1,
-        "Id": 1809,
-        "ImageUrl": "https://bossaudioandcomic-1252317822.image.myqcloud.com/activity/document/9d4e876cdc10ccab55e179a0931c02be.jpg",
-        "MD5": "2b054021bacfc9fa19799dd2e53037da",
-        "MSize": "182.8KB",
-        "Name": "谁让他修仙的！",
+        "Id": 2669,
+        "ImageUrl": "https://bossaudioandcomic-1252317822.image.myqcloud.com/activity/document/8e7f0240ab213ebcb91adf09f61b96c2.jpg",
+        "MD5": "bdb41b085b5ce89fc2c8470e16e5d597",
+        "MSize": "1.0M",
+        "Name": "夏与晚",
         "PreviewImages": [
-          "https://bossaudioandcomic-1252317822.image.myqcloud.com/activity/document/156f9bbe566d7f206c1ab5708b0f6209.jpg"
+          "https://bossaudioandcomic-1252317822.image.myqcloud.com/activity/document/6c358871b4d82afb1574004e6f56e68c.jpg"
         ],
         "PreviewTypes": [
           0
         ],
-        "ThemeBackGround": "#CCE3EA",
+        "ThemeBackGround": "#f8b5b7",
         "ThemeSubType": 0,
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "苟在初圣魔门当人材阅读背景",
-        "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/95c7343942492c943646ccba129aa9f3.zip",
+        "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/f6c6e9de9e070c66191ff8dc6df77a81.zip",
         "HaveStatus": 1,
         "Id": 2029,
         "ImageUrl": "https://bossaudioandcomic-1252317822.image.myqcloud.com/activity/document/1cb8f3daf28d9bcac35dbf5693653f36.jpg",
-        "MD5": "95c7343942492c943646ccba129aa9f3",
-        "MSize": "194.6KB",
+        "MD5": "f6c6e9de9e070c66191ff8dc6df77a81",
+        "MSize": "194.8KB",
         "Name": "正气旗",
         "PreviewImages": [
           "https://bossaudioandcomic-1252317822.image.myqcloud.com/activity/document/27d753e839e33b3e19f4db43c6ff8b19.jpg"
@@ -40,6 +44,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "重启人生上架活动解锁",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/2dac8bdb993fd93701fa8d3e10cfe558.zip",
         "HaveStatus": 1,
@@ -59,6 +65,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "元始法则上架活动解锁",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/ad5d0f7d063afcd06b3289cd93425261.zip",
         "HaveStatus": 1,
@@ -68,7 +76,7 @@
         "MSize": "389.1KB",
         "Name": "元始法则",
         "PreviewImages": [
-          "https://bossaudioandcomic-1252317822.image.myqcloud.com/activity/document/328909d39c7b1f9158deda1d3e9d6b29.jpg"
+          "https://bossaudioandcomic-1252317822.image.myqcloud.com/activity/document/6be7e07262e81e31b6414e18f789fce0.jpg"
         ],
         "PreviewTypes": [
           0
@@ -78,6 +86,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "借剑上架活动解锁",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/fff6a0b2fe353ac0d3ff73f503f41eb0.zip",
         "HaveStatus": 1,
@@ -97,6 +107,29 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
+        "Description": "出圈指数解锁",
+        "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/2b054021bacfc9fa19799dd2e53037da.zip",
+        "HaveStatus": 1,
+        "Id": 1809,
+        "ImageUrl": "https://bossaudioandcomic-1252317822.image.myqcloud.com/activity/document/9d4e876cdc10ccab55e179a0931c02be.jpg",
+        "MD5": "2b054021bacfc9fa19799dd2e53037da",
+        "MSize": "182.8KB",
+        "Name": "谁让他修仙的！",
+        "PreviewImages": [
+          "https://bossaudioandcomic-1252317822.image.myqcloud.com/activity/document/156f9bbe566d7f206c1ab5708b0f6209.jpg"
+        ],
+        "PreviewTypes": [
+          0
+        ],
+        "ThemeBackGround": "#CCE3EA",
+        "ThemeSubType": 0,
+        "ThemeType": 101
+      },
+      {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "出圈指数解锁",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/16e6229f59b42ea0c98839802195082f.zip",
         "HaveStatus": 1,
@@ -116,6 +149,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "说好开发消消乐，地球战争什么鬼上架活动解锁",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/b6f38a3edb1803f1cec0cddcf4c80c8c.zip",
         "HaveStatus": 1,
@@ -123,7 +158,7 @@
         "ImageUrl": "https://bossaudioandcomic-1252317822.image.myqcloud.com/activity/document/271fb2af1e792144d1cde98b706d8d51.jpg",
         "MD5": "b6f38a3edb1803f1cec0cddcf4c80c8c",
         "MSize": "478.0KB",
-        "Name": "说好开发消消乐，",
+        "Name": "说好开发消消乐",
         "PreviewImages": [
           "https://bossaudioandcomic-1252317822.image.myqcloud.com/activity/document/d2537d4f633acdaff0de7602e61f075b.jpg"
         ],
@@ -135,6 +170,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "没钱修什么仙？上架活动解锁",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/506022f520d792fe66e17be66f192956.zip",
         "HaveStatus": 1,
@@ -144,7 +181,7 @@
         "MSize": "18.1KB",
         "Name": "没钱修什么仙？",
         "PreviewImages": [
-          "https://bossaudioandcomic-1252317822.image.myqcloud.com/activity/document/92791b381abdd63f580b07a99edd9027.jpg"
+          "https://bossaudioandcomic-1252317822.image.myqcloud.com/activity/document/0c04872784ef474ee9e5588c4525c286.jpg"
         ],
         "PreviewTypes": [
           0
@@ -154,6 +191,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "鸣龙上架活动解锁",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/52c613ba2406bee7390edc3190b98361.zip",
         "HaveStatus": 1,
@@ -173,6 +212,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "普罗之主阅读背景",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/3d855b89749aaa9b83ed920be69f7e1a.zip",
         "HaveStatus": 1,
@@ -182,7 +223,7 @@
         "MSize": "451.4KB",
         "Name": "普罗之主",
         "PreviewImages": [
-          "https://bossaudioandcomic-1252317822.image.myqcloud.com/activity/document/0edfc18dd48661bd876f76be25227f32.jpg"
+          "https://bossaudioandcomic-1252317822.image.myqcloud.com/activity/document/10b127383b95a9a8b4cec32a6c4facf9.jpg"
         ],
         "PreviewTypes": [
           0
@@ -192,6 +233,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "捞尸人上架活动解锁",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/beb04351f4a1ccabe06f7eef6d07be8f.zip",
         "HaveStatus": 1,
@@ -201,7 +244,7 @@
         "MSize": "44.8KB",
         "Name": "捞尸人",
         "PreviewImages": [
-          "https://bossaudioandcomic-1252317822.image.myqcloud.com/activity/document/653866d52929e22946b79697b2b7909e.jpg"
+          "https://bossaudioandcomic-1252317822.image.myqcloud.com/activity/document/5bb9f29a0b42c447a981aa05bf37fba8.jpg"
         ],
         "PreviewTypes": [
           0
@@ -211,6 +254,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "在美漫当心灵导师的日子出圈指数Lv4奖励",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/2b6d343e51d4f247fad0d743c19e8fd7.zip",
         "HaveStatus": 1,
@@ -230,6 +275,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "夜无疆上架活动解锁",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/7a0a507c7562290e9916aea00109e697.zip",
         "HaveStatus": 1,
@@ -249,6 +296,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "《全职法师》专题卡牌活动集齐人数达成奖励",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/4d9f7c3ecaf0c3fd9fdf44c3175f4435.zip",
         "HaveStatus": 1,
@@ -268,6 +317,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "天倾之后上架活动解锁",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/0deeb781160ea9a6bce6335ccb614892.zip",
         "HaveStatus": 1,
@@ -287,6 +338,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "大道之上上架活动解锁",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/c9a003ddc801c3049434661488f9fe2d.zip",
         "HaveStatus": 1,
@@ -296,7 +349,7 @@
         "MSize": "222.9KB",
         "Name": "大道之上",
         "PreviewImages": [
-          "https://bossaudioandcomic-1252317822.image.myqcloud.com/activity/document/e1ae21e54eb311dd7e3b3b9eb1144a34.jpg"
+          "https://bossaudioandcomic-1252317822.image.myqcloud.com/activity/document/4e85fb37d9b24fd6cbbfad77d408cb13.jpg"
         ],
         "PreviewTypes": [
           0
@@ -306,6 +359,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "青山上架活动解锁",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/30e6e90f2ab72ae02cbfff6f797e7f8d.zip",
         "HaveStatus": 1,
@@ -315,7 +370,7 @@
         "MSize": "783.3KB",
         "Name": "青山",
         "PreviewImages": [
-          "https://bossaudioandcomic-1252317822.image.myqcloud.com/activity/document/e2505379333466813eaaf0c10cdf11bf.jpg"
+          "https://bossaudioandcomic-1252317822.image.myqcloud.com/activity/document/0bce2542e05ba782416e736f494569cb.jpg"
         ],
         "PreviewTypes": [
           0
@@ -325,6 +380,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "仙工开物上架活动解锁",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/4a7b745885d2113cc367604367041ef4.zip",
         "HaveStatus": 1,
@@ -344,6 +401,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "吞噬星空2起源大陆上架活动解锁",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/bcff0390cac69fe1a21213b4c71c674a.zip",
         "HaveStatus": 1,
@@ -353,7 +412,7 @@
         "MSize": "2.3M",
         "Name": "吞噬星空2背景",
         "PreviewImages": [
-          "https://bossaudioandcomic-1252317822.image.myqcloud.com/activity/document/b765c4d61eee70f1410fb78c920e94cf.jpg"
+          "https://bossaudioandcomic-1252317822.image.myqcloud.com/activity/document/5f8794cc5137769c018b855c52c1a5ba.jpg"
         ],
         "PreviewTypes": [
           0
@@ -363,6 +422,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "《都重生了谁还谈恋爱啊》专题卡牌活动集齐人数达成奖励",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/9627150781e094549ec52b8f010ca2e4.zip",
         "HaveStatus": 1,
@@ -382,6 +443,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "仙工开物-出圈4奖励 阅读背景",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/fbfaf50ad1d6172a734a0f22e1f60359.zip",
         "HaveStatus": 1,
@@ -401,6 +464,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "天命之上上架活动解锁",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/ba00a2dead32de805fe5e43394b6b646.zip",
         "HaveStatus": 1,
@@ -410,7 +475,7 @@
         "MSize": "713.3KB",
         "Name": "天命之上",
         "PreviewImages": [
-          "https://bossaudioandcomic-1252317822.image.myqcloud.com/activity/document/cdc9a89d47c0649182db3179419f46ec.jpg"
+          "https://bossaudioandcomic-1252317822.image.myqcloud.com/activity/document/5c71afa9d17ef58b05657ffac97f2bb9.jpg"
         ],
         "PreviewTypes": [
           0
@@ -420,13 +485,15 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "叶轻眉日记专属主题",
-        "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/e35403c0feeaee0e8a0849c13d724117.zip",
+        "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/0a6fd6d4ec721306dc1915ae86bc372f.zip",
         "HaveStatus": 1,
         "Id": 1471,
         "ImageUrl": "https://bossaudioandcomic-1252317822.image.myqcloud.com/activity/document/5d12e895a0803d689ee55792fb752b22.jpg",
-        "MD5": "e35403c0feeaee0e8a0849c13d724117",
-        "MSize": "426.6KB",
+        "MD5": "0a6fd6d4ec721306dc1915ae86bc372f",
+        "MSize": "310.9KB",
         "Name": "叶轻眉日记主题",
         "PreviewImages": [
           "https://bossaudioandcomic-1252317822.image.myqcloud.com/activity/document/accbcb6a68185bff5cc10bdb377c1fc2.jpg"
@@ -439,6 +506,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "请天下赴死上架活动解锁",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/275e64797f5fe6ef8b2a11343854aa8d.zip",
         "HaveStatus": 1,
@@ -458,6 +527,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "他们越反对，越是说明我做对了上架活动解锁",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/1a502a5f72c07925e3eee8f240bbbdda.zip",
         "HaveStatus": 1,
@@ -477,6 +548,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "重回1982小渔村-出圈4奖励 阅读背景",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/f9f84509132bbde2d8640f466175ca6b.zip",
         "HaveStatus": 1,
@@ -496,6 +569,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "我的超能力每周刷新-出圈4奖励 阅读背景",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/32bd7a4276672fa572403943bc3d14d4.zip",
         "HaveStatus": 1,
@@ -515,6 +590,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "文豪1978上架活动解锁",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/62390b90d7f66da955c1450832dfb40f.zip",
         "HaveStatus": 1,
@@ -524,7 +601,7 @@
         "MSize": "1.8M",
         "Name": "文豪1978",
         "PreviewImages": [
-          "https://bossaudioandcomic-1252317822.image.myqcloud.com/activity/document/e61b937e047ce9b8569551f8511e210a.jpg"
+          "https://bossaudioandcomic-1252317822.image.myqcloud.com/activity/document/4375937ada1841fb684d529fe23cd4f1.jpg"
         ],
         "PreviewTypes": [
           0
@@ -534,6 +611,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "都重生了谁谈恋爱啊-出圈4奖励 阅读背景",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/d7e2039c312150b87225b0dd3e1ea67b.zip",
         "HaveStatus": 1,
@@ -543,7 +622,7 @@
         "MSize": "480.8KB",
         "Name": "都重生了谁谈恋爱",
         "PreviewImages": [
-          "https://bossaudioandcomic-1252317822.image.myqcloud.com/activity/document/658ca333d05a65e3663a89e695c52eb3.jpg"
+          "https://bossaudioandcomic-1252317822.image.myqcloud.com/activity/document/3d132c61c7500106b595cd070516c3d4.jpg"
         ],
         "PreviewTypes": [
           0
@@ -553,6 +632,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "女侠且慢出圈4奖励-阅读背景",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/f71c22a0894c1deeaf5e30129aa7d3d1.zip",
         "HaveStatus": 1,
@@ -562,7 +643,7 @@
         "MSize": "777.6KB",
         "Name": "女侠且慢",
         "PreviewImages": [
-          "https://bossaudioandcomic-1252317822.image.myqcloud.com/activity/document/135eb23a274ffad040a60a95644be8f0.png"
+          "https://bossaudioandcomic-1252317822.image.myqcloud.com/activity/document/00aab0c915e96f16b14111189d60dac3.jpg"
         ],
         "PreviewTypes": [
           0
@@ -572,6 +653,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "玄鉴仙族出圈4奖励-阅读背景",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/c65fc349ad3e3bde1b1f5b969efab694.zip",
         "HaveStatus": 1,
@@ -591,6 +674,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "《衣冠不南渡》上架活动奖励",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/b362e9e3b19876417eab87e5b97e736a.zip",
         "HaveStatus": 1,
@@ -610,6 +695,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "《术师手册》专题卡牌活动人数达成奖励",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/b273b5f96970ef933258fca1a9a731f6.zip",
         "HaveStatus": 1,
@@ -629,6 +716,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "《术师手册》专题卡牌活动人数达成奖励",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/c4360393e5cbd444adb61ae89402d4fd.zip",
         "HaveStatus": 1,
@@ -648,6 +737,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "《御兽之王》上架活动奖励",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/48cc6a0b0d30c0cc4f7ff48397022343.zip",
         "HaveStatus": 1,
@@ -667,6 +758,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "隐秘死角上架活动奖励",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/65fe93563257e3a625755c6dadaab4f3.zip",
         "HaveStatus": 1,
@@ -686,6 +779,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "《灵境行者》专题卡牌活动人数达成奖励",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/94eef96337e4fe70485f553121e6c7be.zip",
         "HaveStatus": 1,
@@ -705,6 +800,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "《灵境行者》专题卡牌活动人数达成奖励",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/a9a63799c03af79961abe2abd546a563.zip",
         "HaveStatus": 1,
@@ -724,6 +821,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "《道诡异仙》专题卡牌活动人数达成奖励",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/32ffb6d1e14c328c2c3380a1b8ca09bc.zip",
         "HaveStatus": 1,
@@ -743,6 +842,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "《道诡异仙》专题卡牌活动人数达成奖励",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/a586b4aaae128abd0451a3c857feb562.zip",
         "HaveStatus": 1,
@@ -762,6 +863,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "出圈福利",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/e7fa660913bbad7d3218300454c7f1c8.zip",
         "HaveStatus": 1,
@@ -781,6 +884,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "出圈福利",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/0f0b85fc0c9f6131cca9cc76fec2b2bb.zip",
         "HaveStatus": 1,
@@ -800,6 +905,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "出圈福利",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/6a34e60bca8b5ab3d18b101d4e7b4a28.zip",
         "HaveStatus": 1,
@@ -819,6 +926,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "出圈四福利",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/0117fe28e9f7c3866365bdc270e42b44.zip",
         "HaveStatus": 1,
@@ -838,6 +947,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "点娘读书日阅读主题",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/15ca028c316332610b96bd9b7652a9a8.zip",
         "HaveStatus": 1,
@@ -857,13 +968,15 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "《宿命之环》上架活动奖励",
-        "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/1820f7661c65c6668afe2dc9f86e164b.zip",
+        "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/8aaafff53a8ae576b7e8f470fa76ad54.zip",
         "HaveStatus": 1,
         "Id": 1147,
         "ImageUrl": "https://bossaudioandcomic-1252317822.image.myqcloud.com/activity/document/ed0db7ebf0c48d7bca96ee4acb669193.jpg",
-        "MD5": "1820f7661c65c6668afe2dc9f86e164b",
-        "MSize": "4.8M",
+        "MD5": "8aaafff53a8ae576b7e8f470fa76ad54",
+        "MSize": "1.4M",
         "Name": "宿命之环",
         "PreviewImages": [
           "https://bossaudioandcomic-1252317822.image.myqcloud.com/activity/document/21198ad39863a4328fa0a2ae4ec1e055.jpg"
@@ -876,6 +989,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "极光之意出圈四福利",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/d30f7168b363f12ac01b27e1babbbeab.zip",
         "HaveStatus": 1,
@@ -895,6 +1010,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "《终宋》出圈四福利",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/04ded0feac9964ca5cb50ea6a3c50ded.zip",
         "HaveStatus": 1,
@@ -914,6 +1031,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "《我为长生仙》上架活动奖励",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/8f93331665a67309dff37bd23187315b.zip",
         "HaveStatus": 1,
@@ -933,6 +1052,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "《谁让他修仙的！》上架活动奖励",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/21c3ce1594793a5854728f5da3690e93.zip",
         "HaveStatus": 1,
@@ -952,6 +1073,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "《北宋穿越指南》上架活动奖励",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/3753b66d2ff229590b2c490eb8df8008.zip",
         "HaveStatus": 1,
@@ -971,6 +1094,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "“仲春初四日，春色正中分”，跟着点娘一起春日出游吧！",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/4896b3cd69d1f45dd52910e00af5da33.zip",
         "HaveStatus": 1,
@@ -990,6 +1115,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "《乱世书》上架活动奖励",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/e95c4b0c30530fb78d39be0cb37eaacd.zip",
         "HaveStatus": 1,
@@ -1009,6 +1136,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "点娘情人节系列阅读主题",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/af074edaa4556d9bfc3cc82e192f0a0a.zip",
         "HaveStatus": 1,
@@ -1028,6 +1157,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "点娘音乐节系列阅读主题",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/1840209adbe147cc5e13dfa60df5aa4a.zip",
         "HaveStatus": 1,
@@ -1047,6 +1178,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "《刚成仙神，子孙求我出山》上架活动奖励",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/b0ee401f0e150bfec9afddd67adffcc4.zip",
         "HaveStatus": 1,
@@ -1066,6 +1199,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "作品上架活动奖励",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/e96eadd376e543529408fffbe4a4d36b.zip",
         "HaveStatus": 1,
@@ -1085,6 +1220,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "出圈lv4奖励",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/2c52ed0d59742a9dce68c61f2c6128ad.zip",
         "HaveStatus": 1,
@@ -1104,6 +1241,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "《唐人的餐桌》上架活动奖励",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/7847f7e4998f704ea97d8fcadc9aa266.zip",
         "HaveStatus": 1,
@@ -1123,6 +1262,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "《深海余烬》上架预热活动获得",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/b423fc67162c6150cae608a4dad8a3cc.zip",
         "HaveStatus": 1,
@@ -1142,6 +1283,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "点娘万圣节系列阅读主题",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/a2b89c6467cf9caf35bbd4f413c3db85.zip",
         "HaveStatus": 1,
@@ -1161,6 +1304,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "《灵境行者》出圈lv4奖励",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/7c4cdfd7353c8ed3701f62f0de358bd8.zip",
         "HaveStatus": 1,
@@ -1180,6 +1325,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "《灵境行者》上架活动奖励",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/66979a329277ee9862806c4f03f150a9.zip",
         "HaveStatus": 1,
@@ -1199,6 +1346,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "《天庭最后一个大佬》上架奖励",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/b30b1e4f768af0082fd7e17b30ac569e.zip",
         "HaveStatus": 1,
@@ -1218,6 +1367,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "《这游戏也太真实了》专属",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/abf991306208ef04b58affd2bc43f309.zip",
         "HaveStatus": 1,
@@ -1237,6 +1388,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "光阴之外",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/5f87d71ee39879c212b1211965e9fceb.zip",
         "HaveStatus": 1,
@@ -1256,6 +1409,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "明克街13号普洱",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/23219699c59e377257d18c32d26e95c9.zip",
         "HaveStatus": 1,
@@ -1275,6 +1430,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "深空彼岸阅读主题",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/e83f423e8e4f43d7f7c8f3f1a9955695.zip",
         "HaveStatus": 1,
@@ -1294,6 +1451,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "宇宙职业选手出圈4阅读主题",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/662a7d0497b94392ada1be0b9615e501.zip",
         "HaveStatus": 1,
@@ -1313,6 +1472,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "《我的属性修行人生》上架奖励",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/4230da8e1c9d10b3d0d3e3ff4340bee8.zip",
         "HaveStatus": 1,
@@ -1332,6 +1493,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "不科学御兽时宇阅读主题",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/0047655bf0bd77295f32d7875d954a30.zip",
         "HaveStatus": 1,
@@ -1351,6 +1514,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "不科学御兽专题卡牌十一阅读背景",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/9365414ff423f68a5cce66d3359ddc53.zip",
         "HaveStatus": 1,
@@ -1370,6 +1535,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "《我就是不按套路出牌》出圈4阅读背景",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/f24eeffb50c5c02ee4921875cc16fecd.zip",
         "HaveStatus": 1,
@@ -1389,6 +1556,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "从红月开始出圈4阅读背景",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/bc37e3edbf73772eb26088e899f13594.zip",
         "HaveStatus": 1,
@@ -1408,6 +1577,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "我的治愈系游戏出圈4阅读背景",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/1609d2391ff0eed58233df1ff712c486.zip",
         "HaveStatus": 1,
@@ -1427,6 +1598,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "夜的命名术出圈4阅读背景",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/6e052cafec14c5c3bf650e3f66c6466d.zip",
         "HaveStatus": 1,
@@ -1446,6 +1619,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "不科学御兽阅读背景",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/f4b55930ff87c1eec17e2b07a9e25e33.zip",
         "HaveStatus": 1,
@@ -1465,6 +1640,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "从红月开始-娃娃阅读背景",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/e03c39236f12ab4a4dd8ab248e067cec.zip",
         "HaveStatus": 1,
@@ -1484,6 +1661,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "东晋北府一丘八阅读背景",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/854bdebe16920f26aacda6d0092fa92c.zip",
         "HaveStatus": 1,
@@ -1503,6 +1682,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "夜的命名术",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/5996ed4957850ce7a12417b290ed3262.zip",
         "HaveStatus": 1,
@@ -1522,6 +1703,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "白泽",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/e05c012cc74289ed20b0cc2eff56e7ef.zip",
         "HaveStatus": 1,
@@ -1541,6 +1724,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "出圈四级阅读主题",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/1b558494f43632687bab8f92e69df10c.zip",
         "HaveStatus": 1,
@@ -1560,6 +1745,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "出圈四级阅读主题",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/a946b5c9c6de59ddef09a83876ca9ad5.zip",
         "HaveStatus": 1,
@@ -1569,7 +1756,7 @@
         "MSize": "627.3KB",
         "Name": "星门阅读主题",
         "PreviewImages": [
-          "https://bossaudioandcomic-1252317822.image.myqcloud.com/activity/document/3e8a9eda36649f13d24acfe5d2445615.jpg"
+          "https://bossaudioandcomic-1252317822.image.myqcloud.com/activity/document/920279613212972a701dac97bbfc767b.jpg"
         ],
         "PreviewTypes": [
           0
@@ -1579,6 +1766,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "出圈四级阅读主题",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/5a44320b63a6c317938d1f1254d4dc43.zip",
         "HaveStatus": 1,
@@ -1598,6 +1787,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "出圈四级阅读主题",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/9bdfdc95fb030beb4e7f82dc3b7def9b.zip",
         "HaveStatus": 1,
@@ -1617,6 +1808,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "全职艺术家——楚狂",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/2ea8e4b5e94b8d5a444cc142637f8d01.zip",
         "HaveStatus": 1,
@@ -1636,6 +1829,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "参与全职艺术家专题卡牌活动",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/44c938c831cfaf6cd877849dd9051d55.zip",
         "HaveStatus": 1,
@@ -1655,6 +1850,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "《深空彼岸》新书上架奖励",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/dde0cc0dd1b49045f2db49131b7d5656.zip",
         "HaveStatus": 1,
@@ -1674,6 +1871,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "《这个人仙太过正经》新书上架奖励",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/4e16202f05b93e143945180158ab8643.zip",
         "HaveStatus": 1,
@@ -1693,6 +1892,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "《夜的命名术》新书上架奖励",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/6a4b8282bc004d25980a51286aa0ec49.zip",
         "HaveStatus": 1,
@@ -1712,6 +1913,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "于2021年参与临渊行专题卡牌活动获得",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/92efc7fb1b6f545567a1c2629b06df07.zip",
         "HaveStatus": 1,
@@ -1731,6 +1934,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "于2021年6月参与恋爱游戏专题卡牌获得",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/313e7d4ae67141f1f4f5bff2bb271470.zip",
         "HaveStatus": 1,
@@ -1750,6 +1955,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "于2021年4月1日参与我在东京教剑道专题活动获得",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/014c7fb17a0057d1e08bb760ba1c79d8.zip",
         "HaveStatus": 1,
@@ -1769,6 +1976,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "我真没想重生啊阅读主题",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/e73e5e17d733726d9faf13f7b2d2b3b6.zip",
         "HaveStatus": 1,
@@ -1788,6 +1997,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "烂柯棋缘阅读主题",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/031cebd4363b453124ccab68b0005f69.zip",
         "HaveStatus": 1,
@@ -1807,16 +2018,18 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "长夜余火阅读主题",
-        "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/5489cdd577491c7d8340ab20fb983e13.zip",
+        "FileUrl": "https://imgservices-1252317822.file.myqcloud.com/zip/business/长夜余火阅读背景.zip",
         "HaveStatus": 1,
         "Id": 504,
-        "ImageUrl": "https://bossaudioandcomic-1252317822.image.myqcloud.com/activity/document/74f62e136f044d4c15bc1fb977328f6c.jpg",
-        "MD5": "5489cdd577491c7d8340ab20fb983e13",
-        "MSize": "68.7KB",
+        "ImageUrl": "https://bossaudioandcomic-1252317822.image.myqcloud.com/activity/document/ec493b5ea1ed6a84570a96f2ecedc2d4.jpg",
+        "MD5": "b924f72068867b204750e367c65beb22",
+        "MSize": "139.1KB",
         "Name": "长夜余火阅读主题",
         "PreviewImages": [
-          "https://bossaudioandcomic-1252317822.image.myqcloud.com/activity/document/3a4f82539bcc72ba6efec79cd410a09b.jpg"
+          "https://bossaudioandcomic-1252317822.image.myqcloud.com/activity/document/d4bff6781dd56a7ae6ae381bce8d000f.jpg"
         ],
         "PreviewTypes": [
           0
@@ -1826,6 +2039,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "神话版三国阅读主题",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/1efc870e55bccc146cb7941e80dca481.zip",
         "HaveStatus": 1,
@@ -1845,6 +2060,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "《精灵掌门人》出圈指数Lv4达成奖励",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/024c12e77c099cd4c9192f09be6aa6ca.zip",
         "HaveStatus": 1,
@@ -1864,6 +2081,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "仙王的日常生活专属阅读主题",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/f0a0bfd602aacbcbe80a200fa1da7833.zip",
         "HaveStatus": 1,
@@ -1883,6 +2102,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "神秘复苏阅读主题",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/6344fa6532b92c92123ac82ffdf50a61.zip",
         "HaveStatus": 1,
@@ -1902,6 +2123,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "《烂柯棋缘》出圈指数Lv4达成奖励",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/f8c7f8da03b9dd0b6fd24c9708e4a1f8.zip",
         "HaveStatus": 1,
@@ -1921,6 +2144,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "《长夜余火》出圈指数Lv4达成奖励",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/5c24dfb1924e49ea1aec97bd4cf4c362.zip",
         "HaveStatus": 1,
@@ -1940,6 +2165,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "轮回乐园圣焰专属阅读主题",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/f9cb57750b6adb30a9ce5634bf986e9c.zip",
         "HaveStatus": 1,
@@ -1949,7 +2176,7 @@
         "MSize": "139.4KB",
         "Name": "轮回乐园阅读主题",
         "PreviewImages": [
-          "https://bossaudioandcomic-1252317822.image.myqcloud.com/activity/document/cfb631145a8d182e3a76a806f56f6fef.png"
+          "https://bossaudioandcomic-1252317822.image.myqcloud.com/activity/document/914ec784b58df082ad0d234d4fb62efa.jpg"
         ],
         "PreviewTypes": [
           0
@@ -1959,6 +2186,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "黎明公民专属阅读主题",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/971005a661961683c88338960b7d6265.zip",
         "HaveStatus": 1,
@@ -1968,7 +2197,7 @@
         "MSize": "113.4KB",
         "Name": "黎明之剑阅读主题",
         "PreviewImages": [
-          "https://bossaudioandcomic-1252317822.image.myqcloud.com/activity/document/92a6926e6b7356a10437ace5c284cba9.png"
+          "https://bossaudioandcomic-1252317822.image.myqcloud.com/activity/document/59e1c1da6ab99ed877ac1e24198ad829.jpg"
         ],
         "PreviewTypes": [
           0
@@ -1978,6 +2207,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "亏成首富从游戏开始",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/8f456f12ec2b5f72cd9b3a64a85a09e5.zip",
         "HaveStatus": 1,
@@ -1997,6 +2228,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "狗奴才！",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/cb3fa9f8394fcfe00d66cb1c5fca81ba.zip",
         "HaveStatus": 1,
@@ -2016,6 +2249,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "我是这诸天万族的劫！",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/5b26e9bf08244ed31de311940781c68d.zip",
         "HaveStatus": 1,
@@ -2035,6 +2270,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "《临渊行》出圈指数Lv4达成奖励",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/117e4aa48b968c637e6c2dc7285d4ddf.zip",
         "HaveStatus": 1,
@@ -2054,6 +2291,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "《大奉打更人》出圈指数Lv4达成奖励",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/a64c25f812f000c68de535f243c58098.zip",
         "HaveStatus": 1,
@@ -2073,6 +2312,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "《问道红尘》角色流苏专属阅读皮肤",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/4497a6ac6c1df7c170020180d3a30960.zip",
         "HaveStatus": 1,
@@ -2092,6 +2333,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "《我师兄实在太稳健了》专题卡牌活动可得",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/5ac44f5b47ec6bb847d71cc098106190.zip",
         "HaveStatus": 1,
@@ -2111,6 +2354,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "《临渊行》角色苏云专属阅读皮肤",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/95875fcb8ad2b18657e5bdd4759e733a.zip",
         "HaveStatus": 1,
@@ -2130,6 +2375,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "青冥浩荡不见底，日月照耀金银台。",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/8d14b3b45e106f6b5cf127ed3d0e6cb5.zip",
         "HaveStatus": 1,
@@ -2149,6 +2396,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "过去未来，且看小人物的精彩人生。",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/00a19db1ebb11e6fb7d0fa5eacb606da.zip",
         "HaveStatus": 1,
@@ -2168,6 +2417,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "黄沙百战穿金甲，不破楼兰终不还。",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/1efd3868c41342a8494285673c946ad8.zip",
         "HaveStatus": 1,
@@ -2187,6 +2438,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "混沌之中，恍惚存亡，何所运为。",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/17186071a70a5bf594801123199d66ea.zip",
         "HaveStatus": 1,
@@ -2206,6 +2459,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "秾艳一枝细看取，芳心千重似束。",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/7d26c479b9ccb7d17e389989822edac3.zip",
         "HaveStatus": 1,
@@ -2225,6 +2480,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "油纸伞中凝怨黛，丁香花下湿清眸。",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/354883825e45894aec9c430f798dc589.zip",
         "HaveStatus": 1,
@@ -2244,25 +2501,29 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "向晚竹林寂，无人空闭关",
-        "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/f1cb8da875c1f9f51ff1d5647cf7b043.zip",
+        "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/55a07ba964dd1d69f1df851c32ed9589.zip",
         "HaveStatus": 1,
         "Id": 314,
         "ImageUrl": "https://bossaudioandcomic-1252317822.image.myqcloud.com/activity/document/699a7dd992a9fefbbd1b46b5806a7b02.jpg",
-        "MD5": "f1cb8da875c1f9f51ff1d5647cf7b043",
-        "MSize": "1.5M",
+        "MD5": "55a07ba964dd1d69f1df851c32ed9589",
+        "MSize": "457.4KB",
         "Name": "竹林清风",
         "PreviewImages": [
-          "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/d67b8a685df8266be360443fedede864.pag"
+          "https://imgservices-1252317822.image.myqcloud.com/coco/b08272026/2f4d1b8c.rzevh0.gif"
         ],
         "PreviewTypes": [
-          1
+          0
         ],
         "ThemeBackGround": "#D2E7D3",
         "ThemeSubType": 1,
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "时人不识凌云木，直待凌云始道高。",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/ed27038f786642c762ebabb8a5609006.zip",
         "HaveStatus": 1,
@@ -2282,6 +2543,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "清明时节雨纷纷，路上行人欲断魂",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/81c5582fdb59e19b2bebd4aa770ca63b.zip",
         "HaveStatus": 1,
@@ -2301,6 +2564,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "欲买桂花同载酒，终不似，少年游。",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/f412efdfd3346d0afdd61968752151e5.zip",
         "HaveStatus": 1,
@@ -2324,6 +2589,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "爆竹声中一岁除，春风送暖入屠苏。",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/8ca0d6dc90b956cb414d6003dc8be99b.zip",
         "HaveStatus": 1,
@@ -2347,6 +2614,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "参加奥黛丽卡牌活动获得",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/ae06d1f858d78c723653bce7712246f3.zip",
         "HaveStatus": 1,
@@ -2370,6 +2639,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "不给糖就捣蛋！萌萌的南瓜灯助力节日氛围，Happy Halloween！",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/182f532e596ea91f1f0deb8814125c06.zip",
         "HaveStatus": 1,
@@ -2393,6 +2664,8 @@
         "ThemeType": 101
       },
       {
+        "ActionUrl": "",
+        "ActionUrlEnabled": false,
         "Description": "2019年叶修生日庆典上线，帅气小叶陪你看书！",
         "FileUrl": "https://bossaudioandcomic-1252317822.file.myqcloud.com/activity/document/41c57b2416c076cb973190b31139a95f.zip",
         "HaveStatus": 1,
